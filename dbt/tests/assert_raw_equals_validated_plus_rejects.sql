@@ -35,11 +35,11 @@ rejected as (
 )
 
 select
-    raw.source_file,
-    raw.raw_rows,
-    coalesce(validated.validated_rows, 0) as validated_rows,
-    coalesce(rejected.rejected_rows, 0) as rejected_rows
-from raw
-left join validated on raw.source_file = validated.source_file
-left join rejected using (source_file)
-where raw.raw_rows != coalesce(validated.validated_rows, 0) + coalesce(rejected.rejected_rows, 0)
+    r.source_file,
+    r.raw_rows,
+    coalesce(v.validated_rows, 0) as validated_rows,
+    coalesce(j.rejected_rows, 0) as rejected_rows
+from raw as r
+left join validated as v on r.source_file = v.source_file
+left join rejected as j on r.source_file = j.source_file
+where r.raw_rows != coalesce(v.validated_rows, 0) + coalesce(j.rejected_rows, 0)

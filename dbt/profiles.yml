@@ -19,5 +19,5 @@ nyc_taxi:
       role: TRANSFORMER
       warehouse: TRANSFORM_WH
       database: NYC_TAXI
-      schema: STAGING
+      schema: CI
       threads: 4
