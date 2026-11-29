@@ -19,3 +19,9 @@ The zone look up file will be created like a seed in dbt
 
 
 Failure alerts via on_failure_callback on every task, firing only after retries are exhausted; logs a summary and optionally posts to Slack via a webhook kept in .env
+
+
+## Day 8 — Star schema
+
+- created a new CI_ schema to test the CI workflow in git
+- Used sqlfluff to check the common conventional issues in
