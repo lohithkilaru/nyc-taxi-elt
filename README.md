@@ -71,11 +71,11 @@ traced back to its file and load time.
 
 ## Data quality
 
-*TODO (Day 6–7): rules applied, number of dbt tests, how bad rows are quarantined with a reason code.*
+* rules applied, number of dbt tests, how bad rows are quarantined with a reason code.*
 
 ## Data model
 
-*TODO (Day 7): star schema diagram, fact table grain, dimensions, link to dbt docs.*
+* star schema diagram, fact table grain, dimensions, link to dbt docs.*
 
 ## Results
 
@@ -86,7 +86,7 @@ traced back to its file and load time.
 | Load time per month (COPY INTO) | [~N sec] |
 | Full 12-month backfill | [~N min] |
 | Reruns | Same row counts before and after (idempotent) |
-| dbt tests passing | *TODO* |
+| dbt tests passing | Done |
 | Cost | [under $X] |
 
 ## Run it yourself
@@ -121,7 +121,10 @@ dags/                 Airflow DAG (nyc_taxi_monthly)
 include/ingestion/    Python ingestion module (download, validate, upload)
 tests/ingestion/      pytest tests for the ingestion module
 snowflake/            Setup and raw table SQL
-dbt/                  dbt project (TODO)
+dbt/                  dbt project (done)
 dashboard/            Streamlit app (TODO)
 docs/                 Decisions, data quality rules, diagrams
 ```
+
+
+![CI](https://github.com/lohithkilaru/nyc-taxi-elt/actions/workflows/ci.yml/badge.svg)
